@@ -3,10 +3,10 @@
 Prototype design/nav/bottom bar applied to all existing URLs. Live source
 `~/workspace/calcore-website/` was read only; nothing was deployed.
 
-- 134 food pages + /foods/, 68 recipe pages /recipes/<slug>/ + /recipes/ index,
+- 79 food pages + /foods/ (55 unsourced additions removed 2026-12-29; draft outside site), 68 recipe pages /recipes/<slug>/ + /recipes/ index,
   blog 5 + index, daily 7 + index, after-30, tools index + 3 calculators,
   meal-plans, store, about/contact/privacy/disclaimer/affiliate-disclosure, 404.
-- Sitemap: 231 URLs (163 existing + 68 new recipe URLs). Redirects/headers/ads.txt/robots copied as-is.
+- Sitemap: 176 URLs (163 existing - 55 removed foods + 68 new recipe URLs). Redirects/headers/ads.txt/robots copied as-is.
 - AdSense meta + script (ca-pub-7351551792941450) on every page.
 - Homepage = approved prototype (sample thali 747 kcal / 27.8g protein, search, chips,
   thali builder, sticky bar, localStorage plate + favourites).
