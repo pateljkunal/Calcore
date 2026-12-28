@@ -13,3 +13,5 @@ Prototype design/nav/bottom bar applied to all existing URLs. Live source
 - Neutral "energy-dense" label, no red warnings, no coming-soon/disabled buttons,
   blog pages show no team/date. Existing data only; no invented contacts/reviews.
 - Regenerate: `python3 _build.py` — exclude `_build.py` itself if deploying this folder.
+
+Preview build trigger: 2026-12-29 (redesign-preview branch).
